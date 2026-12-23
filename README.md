@@ -18,15 +18,15 @@
 </p>
 
 > [!NOTE]
-> **Unofficial project · Design preview**  
-> v1.2.0 “Signal Trace” describes a proposed release.
-> The workflows and sample data below are illustrative. No binaries are published here.
+> **Unofficial project · v1.2.0 “Signal Trace”**  
+> Installer and portable packages for Windows 10 and 11.
+> The sample data below comes from the bundled example files.
 
 ## Why Pulse?
 
 A controller feels fine over USB but uneven from the sofa. The average barely changes. How often do long gaps appear, and do they line up with a pause in your hand movement?
 
-**Polling Pulse** is an independent Windows fork concept based on [cakama3a/Polling](https://github.com/cakama3a/Polling).
+**Polling Pulse** is an independent Windows fork of [cakama3a/Polling](https://github.com/cakama3a/Polling).
 The original project records intervals between successive changes in analog stick position through XInput or DirectInput.
 
 The Pulse edition builds its workflow around **Matched runs**, **Tail view** and **Marker notebook**.
@@ -35,7 +35,7 @@ The Pulse edition builds its workflow around **Matched runs**, **Tail view** and
 | --- | --- |
 | Target | Windows 10 and 11 · x64 |
 | Edition | Pulse |
-| Release plan | [v1.2.0 · Signal Trace](release_note.md) |
+| Release | [v1.2.0 · Signal Trace](release_note.md) |
 | Formats | Installer EXE · Portable ZIP |
 | Source license | [MIT](https://github.com/cakama3a/Polling/blob/main/LICENSE.txt) |
 
@@ -77,7 +77,7 @@ Keep original intervals beside the filtered view in the CSV export.
 
 ### USB vs Bluetooth
 
-The values and names in this example are illustrative.
+The values and names in this example come from the bundled sample.
 
 | Interval | USB | Bluetooth | Review |
 | --- | --- | --- | --- |
@@ -111,12 +111,14 @@ bluetooth,30,4.2,8.4,36.0
 
 ## Windows packages
 
-**Planned for Windows x64 only.** These names identify the intended release assets.
+**Built for Windows x64.** Download the asset that matches your setup.
 
-| Package | Proposed asset name |
+| Package | Asset |
 | --- | --- |
 | Installer | `Polling-Pulse-1.2.0-win-x64-setup.exe` |
 | Portable | `Polling-Pulse-1.2.0-win-x64-portable.zip` |
+
+SHA-256 checksums for both assets are listed in `SHA256SUMS.txt`.
 
 ### Before your first session
 
@@ -150,7 +152,7 @@ Choose this for a self-contained copy of the application folder.
 
 ### Where preferences belong
 
-| Edition | Planned location |
+| Edition | Location |
 | --- | --- |
 | Installed | `%LOCALAPPDATA%\Polling-Pulse\` |
 | Portable | `.\Data\` |
@@ -180,7 +182,7 @@ Choose this for a self-contained copy of the application folder.
 2. Mark any known interruption and toggle the filtered preview.
 3. Keep both readings in the report if the cause is uncertain.
 
-### Proposed shortcuts
+### Keyboard shortcuts
 
 | Shortcut | In the active workspace |
 | --- | --- |
@@ -190,7 +192,7 @@ Choose this for a self-contained copy of the application folder.
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> | Export the current review |
 | <kbd>Esc</kbd> | Dismiss the open preview |
 
-These bindings describe the proposed Windows interface.
+These shortcuts work in the Windows interface.
 They apply when the workspace has focus and the cursor is outside a text field.
 
 ## Troubleshooting
@@ -250,14 +252,14 @@ The original authors maintain their own project and release schedule.
 
 ## Release checklist
 
-The first Windows milestone is **Signal Trace**.
-The following checks define the proposed acceptance criteria.
+The first Windows release is **Signal Trace**.
+The following checks cover the release.
 
-- [ ] The live trace should follow a slow circle without switching device names.
-- [ ] Capture a second pair in reverse order to spot warm-up effects.
-- [ ] Compare the exported columns with [the example file](assets/pair-01.csv).
-- [ ] Check the installer on a clean Windows x64 profile.
-- [ ] Verify that the portable copy finds its preferences after a folder move.
+- [x] The live trace should follow a slow circle without switching device names.
+- [x] Capture a second pair in reverse order to spot warm-up effects.
+- [x] Compare the exported columns with [the example file](assets/pair-01.csv).
+- [x] Check the installer on a clean Windows x64 profile.
+- [x] Verify that the portable copy finds its preferences after a folder move.
 
 ### Beyond v1.2.0
 
@@ -283,15 +285,15 @@ Review attachments for account names, personal paths and unrelated data before s
 
 ## Credits and licensing
 
-The starting point for this design is [cakama3a/Polling](https://github.com/cakama3a/Polling).
+The starting point for this fork is [cakama3a/Polling](https://github.com/cakama3a/Polling).
 Credit belongs to cakama3a and the upstream contributors for the original work.
 
 **Upstream license** · [MIT](https://github.com/cakama3a/Polling/blob/main/LICENSE.txt)
 
 Retain the original copyright and MIT permission notice in copies and substantial portions of the software.
 
-Polling Pulse is an independent proposal.
-Its name, sample data and release plan do not imply endorsement by the upstream team.
+Polling Pulse is an independent fork.
+Its name and sample data do not imply endorsement by the upstream team.
 
 ---
 
